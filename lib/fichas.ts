@@ -67,6 +67,18 @@ const propostas: Record<string, Omit<Ficha, "pasta">> = {
     ],
     avaliacao: ["Decompõe números corretamente.", "Identifica complementos numéricos.", "Explica a estratégia utilizada."],
   },
+  "igualdades-numeros-400": {
+    tema: "Igualdades aritméticas e números até 400",
+    objetivos: ["Compreender o sinal = como «vale o mesmo que».", "Ler números até 400 no MAB e na reta numérica.", "Completar sequências numéricas.", "Comparar números com os sinais <, > e =."],
+    sequencia: [
+      { etapa: "Mobilizar conhecimentos", descricao: "Mostrar duas contas com o mesmo valor, como 13 + 7 e 10 + 10, e perguntar o que têm em comum." },
+      { etapa: "Explorar em conjunto", descricao: "Resolver no quadro os primeiros desafios da balança e observar para que lado desce." },
+      { etapa: "Praticar", descricao: "Realizar as seis missões, individualmente ou a pares. Podem ser distribuídas por mais do que uma aula." },
+      { etapa: "Consolidar", descricao: "Pedir aos alunos que inventem igualdades e as confirmem com o MAB." },
+    ],
+    avaliacao: ["Completa igualdades e explica porquê.", "Lê números representados no MAB e na reta.", "Compara números a partir das centenas."],
+    observacoes: "Os números escrevem-se no teclado do computador ou no teclado do ecrã.",
+  },
   "gramatica-regresso": {
     tema: "Classes de palavras e tempos verbais",
     objetivos: ["Identificar classes de palavras num texto.", "Reconhecer diferentes tempos verbais.", "Aplicar conhecimentos gramaticais em contexto."],

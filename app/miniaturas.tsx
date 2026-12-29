@@ -11,6 +11,7 @@ export default function MiniaturaJogo({ jogo, titulo }: Props) {
     "exploradores-outono": ["#E8F4EE", "#1D6A50", "#E58A20"],
     "cacadores-do-c": ["#FDEAE6", "#A94134", "#4175B5"],
     "numeros-amigos-decomposicao": ["#FFF2D9", "#875100", "#4175B5"],
+    "igualdades-numeros-400": ["#FFF2D9", "#875100", "#E58A20"],
     "gramatica-regresso": ["#EAF1FA", "#27568C", "#2E8B68"],
     "vogais-ditongos": ["#FDEAE6", "#A94134", "#4175B5"],
     "sinais-de-outono": ["#FFF2D9", "#875100", "#E58A20"],
@@ -34,6 +35,9 @@ export default function MiniaturaJogo({ jogo, titulo }: Props) {
       break;
     case "numeros-amigos-decomposicao":
       desenho = <><rect x="17" y="20" width="37" height="54" rx="10" fill="#FFFFFF"/><rect x="70" y="20" width="37" height="54" rx="10" fill="#FFFFFF"/><text x="35" y="57" textAnchor="middle" fontSize="30" fontWeight="900" fill={tinta}>7</text><text x="88" y="57" textAnchor="middle" fontSize="30" fontWeight="900" fill={tinta}>3</text><path d="M57 46h10" {...common}/><path d="M49 82h29" stroke={acento} strokeWidth="5" strokeLinecap="round"/></>;
+      break;
+    case "igualdades-numeros-400":
+      desenho = <><path d="M62 28v46M48 76h28M28 30h68" {...common}/><path d="M12 54h32q-3 12-16 12T12 54ZM80 54h32q-3 12-16 12T80 54Z" fill={acento}/><path d="M28 30 14 54M28 30l14 24M96 30 82 54M96 30l14 24" {...common}/></>;
       break;
     case "gramatica-regresso":
       desenho = <><path d="M25 25q17-8 37 3 20-11 37-3v49q-20-7-37 4-19-11-37-4Z" fill="#FFFFFF" stroke={tinta} strokeWidth="3" strokeLinejoin="round"/><path d="M62 28v50M35 41h17m-17 10h17m-17 10h13m25-20h16m-16 10h16m-16 10h12" {...common}/><circle cx="96" cy="19" r="8" fill={acento}/></>;

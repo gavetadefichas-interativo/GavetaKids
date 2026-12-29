@@ -52,6 +52,13 @@ export const jogos: Jogo[] = [
     disciplinas: ["Matemática"],
   },
   {
+    pasta: "igualdades-numeros-400",
+    titulo: "Igualdades e números até 400",
+    descricao: "Equilibrar a balança, ler o MAB e a reta, completar sequências e comparar.",
+    ano: 2,
+    disciplinas: ["Matemática"],
+  },
+  {
     pasta: "gramatica-regresso",
     titulo: "Gramática no regresso à escola",
     descricao: "Classes de palavras e tempos verbais a partir de um texto.",
