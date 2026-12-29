@@ -78,6 +78,40 @@ const propostas: Record<string, Omit<Ficha, "pasta">> = {
     ],
     avaliacao: ["Identifica classes de palavras.", "Distingue tempos verbais trabalhados.", "Justifica respostas gramaticais."],
   },
+  "vogais-ditongos": {
+    tema: "Vogais e ditongos orais",
+    objetivos: ["Reconhecer as vogais em maiúscula e minúscula.", "Identificar a vogal inicial de palavras.", "Formar ditongos e completar palavras."],
+    sequencia: [
+      { etapa: "Mobilizar conhecimentos", descricao: "Dizer palavras que começam por cada vogal." },
+      { etapa: "Explorar em conjunto", descricao: "Fazer no quadro o primeiro jogo da Ilha das Vogais." },
+      { etapa: "Praticar", descricao: "Resolver os restantes jogos, individualmente ou a pares, com o rato e o teclado." },
+      { etapa: "Consolidar", descricao: "Ler as palavras trabalhadas e assinalar os ditongos." },
+    ],
+    avaliacao: ["Associa maiúsculas e minúsculas.", "Identifica a vogal inicial.", "Completa palavras com o ditongo certo."],
+    observacoes: "Tem apoio de voz, se o computador tiver uma voz portuguesa. Sem som, um adulto deve ler as instruções. O nome escrito no diploma não fica guardado.",
+  },
+  "sinais-de-outono": {
+    tema: "Comparação e ordenação de números até 1000",
+    objetivos: ["Comparar números com os sinais >, < e =.", "Ordenar números por ordem crescente e decrescente.", "Agrupar números em relação a um número dado."],
+    sequencia: [
+      { etapa: "Rever os sinais", descricao: "Ler exemplos com maior do que, menor do que e igual a." },
+      { etapa: "Resolver em conjunto", descricao: "Fazer no quadro algumas comparações do nível 1." },
+      { etapa: "Praticar", descricao: "Resolver os seis jogos no nível adequado: até 100 ou até 1000." },
+      { etapa: "Explicar", descricao: "Pedir aos alunos que justifiquem comparações pelo valor posicional." },
+    ],
+    avaliacao: ["Usa corretamente os sinais.", "Ordena números.", "Justifica a comparação."],
+  },
+  "missao-outono": {
+    tema: "Ordem na frase e no texto, nomes e tempos verbais",
+    objetivos: ["Construir frases com sentido.", "Ordenar frases numa sequência.", "Distinguir nomes comuns de nomes próprios.", "Distinguir o presente do passado."],
+    sequencia: [
+      { etapa: "Conversar", descricao: "Recolher palavras e frases sobre o outono." },
+      { etapa: "Demonstrar", descricao: "Resolver no quadro o primeiro desafio de cada missão." },
+      { etapa: "Praticar", descricao: "Realizar as quatro missões, individualmente ou a pares." },
+      { etapa: "Consolidar", descricao: "Escrever um pequeno texto sobre o outono com algumas das frases." },
+    ],
+    avaliacao: ["Ordena palavras e frases.", "Classifica nomes.", "Identifica o tempo verbal."],
+  },
 };
 
 export type RecursoProfessor = Jogo & { ficha: Ficha };

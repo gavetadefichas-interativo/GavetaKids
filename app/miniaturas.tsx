@@ -12,6 +12,9 @@ export default function MiniaturaJogo({ jogo, titulo }: Props) {
     "cacadores-do-c": ["#FDEAE6", "#A94134", "#4175B5"],
     "numeros-amigos-decomposicao": ["#FFF2D9", "#875100", "#4175B5"],
     "gramatica-regresso": ["#EAF1FA", "#27568C", "#2E8B68"],
+    "vogais-ditongos": ["#FDEAE6", "#A94134", "#4175B5"],
+    "sinais-de-outono": ["#FFF2D9", "#875100", "#E58A20"],
+    "missao-outono": ["#FDEAE6", "#A94134", "#E58A20"],
   };
   const [fundo, tinta, acento] = paletas[jogo] ?? ["#EAF1FA", "#27568C", "#E58A20"];
   const common = { stroke: tinta, strokeWidth: 3, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, fill: "none" };
@@ -34,6 +37,15 @@ export default function MiniaturaJogo({ jogo, titulo }: Props) {
       break;
     case "gramatica-regresso":
       desenho = <><path d="M25 25q17-8 37 3 20-11 37-3v49q-20-7-37 4-19-11-37-4Z" fill="#FFFFFF" stroke={tinta} strokeWidth="3" strokeLinejoin="round"/><path d="M62 28v50M35 41h17m-17 10h17m-17 10h13m25-20h16m-16 10h16m-16 10h12" {...common}/><circle cx="96" cy="19" r="8" fill={acento}/></>;
+      break;
+    case "vogais-ditongos":
+      desenho = <text x="62" y="60" textAnchor="middle" fontSize="38" fontWeight="900" fill={tinta}>a e i</text>;
+      break;
+    case "sinais-de-outono":
+      desenho = <text x="62" y="61" textAnchor="middle" fontSize="40" fontWeight="900" fill={tinta}>{"> <"}</text>;
+      break;
+    case "missao-outono":
+      desenho = <><path d="M40 72C36 38 58 20 92 20c0 34-18 54-46 48Z" fill={acento} opacity=".75"/><path d="M34 78 74 38" {...common}/></>;
       break;
     default:
       desenho = <><circle cx="62" cy="46" r="24" fill={acento}/><path d="M50 46h24M62 34v24" {...common}/></>;

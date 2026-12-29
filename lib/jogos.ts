@@ -58,6 +58,27 @@ export const jogos: Jogo[] = [
     ano: 3,
     disciplinas: ["Português"],
   },
+  {
+    pasta: "vogais-ditongos",
+    titulo: "Vogais e Ditongos com o Byte",
+    descricao: "Doze jogos para reconhecer as vogais e formar os ditongos.",
+    ano: 1,
+    disciplinas: ["Português"],
+  },
+  {
+    pasta: "sinais-de-outono",
+    titulo: "Sinais de Outono",
+    descricao: "Comparar números até 100 e até 1000 com os sinais >, < e =.",
+    ano: 3,
+    disciplinas: ["Matemática"],
+  },
+  {
+    pasta: "missao-outono",
+    titulo: "Missão Outono",
+    descricao: "Ordenar palavras e frases, distinguir nomes e reconhecer tempos verbais.",
+    ano: 4,
+    disciplinas: ["Português"],
+  },
 ];
 
 export function jogosDe(ano: number, disciplina: Disciplina): Jogo[] {
